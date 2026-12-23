@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Aktivera det inbyggda menyhanteringssyst
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Aktivera språkadministration');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Hantera registret över språkinställningar, språkpaket, hälsokontroller och åsidosättanden av webbplatsens översättningar.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Starta på webbläsarens språk');
 define('_MI_SYSTEM_BNAME14', 'Språkväxlare');

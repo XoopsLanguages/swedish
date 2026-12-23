@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Flagga (valfritt)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatisk flagga (baserat på språk)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'En flagga tilldelas automatiskt. Välj en lokal PNG från bilder/flaggor för att åsidosätta den, eller rensa filnamnet för att återställa det automatiska valet.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'En flagga tilldelas automatiskt. Välj en annan från images/flags, eller den automatiska flaggan för att gå tillbaka.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Ladda ner resultat');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Laddat ner och installerat');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP skickas till webbläsaren (inte installerat)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d källfiler uppdaterade. Säkerhe
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Kod förhandsvisning');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtrera efter språknamn eller kod');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Valda (inklusive dolda rader):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Visa nya besökare språket i deras webbläsare, om det är aktiverat här');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Annars ser nya besökare standardspråket. Språkblocket och språket i användarprofilen har alltid företräde.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Rensa översättningscache');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Uppdatera översättningar efter manuella redigeringar. Rensar också all renderad Smarty-utgångscache.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Översättning och renderade Smarty-utdatacacher rensades.');
