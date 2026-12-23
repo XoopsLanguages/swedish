@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Länkar');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Objekt');
+
+// ---- scaffolded for [swedish] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Inget publicerat säkerhetsmeddelande gäller en installerad version (kontrollerat med Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Kontroll av säkerhetsmeddelanden är inte tillgänglig.');

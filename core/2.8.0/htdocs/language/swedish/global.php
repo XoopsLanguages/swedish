@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [swedish] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Visa lösenord');
+define('_HIDE_PASSWORD', 'Dölj lösenord');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Kontot sparades inte: dess nuvarande nivå kunde inte läsas. Försök igen.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Kontot aktiverades inte: dess ihågkomna enheter kunde inte glömmas. Försök igen.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Kontot sparades inte: dess nivå ändrades av någon annan under tiden. Läs in kontot på nytt och försök igen.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Kontot kunde inte sparas.');

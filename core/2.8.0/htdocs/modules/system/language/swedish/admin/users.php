@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s användare hittades');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Ingen sådan användare');
+
+// ---- scaffolded for [swedish] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'E-postadressen är inte giltig');

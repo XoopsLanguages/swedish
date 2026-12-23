@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Kontrollera tabell(er)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analysera tabell(er)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'post(er)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimera tabell(er)');
+
+// ---- scaffolded for [swedish] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Dumpkatalogen kunde inte skapas eller skyddas, så ingen dump skrevs.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Dumpen skrevs, men dess behörigheter kunde inte begränsas till ägaren (0600). Kontrollera filen innan du låter den ligga kvar på servern.');

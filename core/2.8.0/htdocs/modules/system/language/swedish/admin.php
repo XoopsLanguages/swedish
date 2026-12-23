@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Användning');
 define('_AM_SYSTEM_ACTIVE', 'Aktiv');
 define('_AM_SYSTEM_MENUS', 'Menyer');
 define('_AM_SYSTEM_MENUS_DESC', 'Hantera webbplatsnavigeringsmenyer');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Språk');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Hantera installerade gränssnittsspråk, språkpaketens status och webbplatsens egna översättningar.');

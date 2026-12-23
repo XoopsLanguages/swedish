@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Inaktivera kommentarer');
 define('_CM_USER', 'Namn');
 define('_CM_EMAIL', 'E-post');
 define('_CM_URL', 'Webbplats');
+
+// ---- scaffolded for [swedish] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Kommentaren kunde inte sparas.');

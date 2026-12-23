@@ -126,3 +126,21 @@ define('_US_PM', 'PM');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Är du säker på att du vill logga ut?');
+
+// ---- scaffolded for [swedish] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Lösenordet innehåller ett tecken som inte kan användas.');
+define('_US_PWDTOOLONG', 'Lösenordet överskrider den maximala längden.');
+define('_US_FORGETDEVICES', 'Glöm ihågkomna enheter');
+define('_US_FORGETDEVICES_CONFIRM', 'Hindra alla enheter som kommer ihåg det här kontot från att logga in automatiskt? Varje enhet frågar efter ditt lösenord nästa gång. Sessioner som redan är öppna på andra enheter förblir öppna tills de tar slut; ändra ditt lösenord för att avsluta dem också.');
+define('_US_FORGETDEVICES_DONE', 'Dina ihågkomna enheter har glömts. Varje enhet frågar efter ditt lösenord nästa gång.');
+define('_US_FORGETDEVICES_FAILED', 'Dina ihågkomna enheter kunde inte glömmas. Försök igen senare.');
+define('_US_REMEMBER_NOT_CLEARED', 'En ihågkommen inloggning på den här enheten kunde inte rensas på servern. Ägaren kan stoppa den med ”Glöm ihågkomna enheter” i sina kontoinställningar.');
+define('_US_LOGOUT_UNCONFIRMED', 'Den här enheten är utloggad, men webbplatsen kunde inte bekräfta att den ihågkomna inloggningen avbröts. Om du tror att cookien har kopierats, använd ”Glöm ihågkomna enheter” eller ändra ditt lösenord.');
+define('_US_REMEMBER_NOT_SAVED', 'Du är inloggad, men den här enheten kunde inte komma ihåg. Du får frågan om ditt lösenord nästa gång.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webbansvariga');
+define('_US_GROUP_USERS', 'Registrerade användare');
+define('_US_GROUP_ANONYMOUS', 'Anonyma användare');
+define('_US_LANGUAGE', 'Språk');
+define('_US_LANGUAGE_DESC', 'Välj det språk som ska användas för ditt konto.');

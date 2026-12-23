@@ -19,7 +19,7 @@ $content = '
 <h3>Krav</h3>
 <ul>
     <li>WWW Server (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS, etc)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 eller högre, 8.4+ rekommenderas</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 eller högre, 8.5+ rekommenderas</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 eller högre, 8.4.5+ rekommenderas </li>
 </ul>
 <h3>Innan du install</h3>

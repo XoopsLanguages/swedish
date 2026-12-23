@@ -37,3 +37,6 @@ define('_CONTINUE', 'Fortsätt');
 define('XOOPS_ERROR_ENCOUNTERED', 'Fel');
 define('XOOPS_ERROR_SEE_BELOW', 'Se nedan för meddelanden.');
 define('_FILE_ACCESS_ERROR', 'Kunde inte komma åt filen %s');
+
+// ---- scaffolded for [swedish] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Växla navigering');

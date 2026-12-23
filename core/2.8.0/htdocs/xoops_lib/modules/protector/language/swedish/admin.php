@@ -11,7 +11,7 @@ define('_AM_TH_agent', 'AGENT');
 define('_AM_TH_TYPE', 'typ');
 define('_AM_TH_DESCRIPTION', 'Beskrivning');
 define('_AM_TH_BADIPS','Dåliga IP-adresser<br><br><span style="font-weight:normal;">Skriv varje IP en rad<br>tomt betyder att alla IP-adresser är tillåtna</span>');
-define('_AM_TH_GROUP1IPS','Tillåtna IP-adresser för grupp=1<br><br><span style="font-weight:normal;">Skriv varje IP en rad.<br>192.168. betyder 192.168.*<br>blank betyder att alla IP-adresser är tillåtna</span>');
+define('_AM_TH_GROUP1IPS','Tillåtna IP-adresser för grupp=1<br><br><span style="font-weight:normal;">Ange en adress eller ett prefix per rad. Prefix slutar med punkt eller kolon (192.168. eller 2001:db8:).<br>Ta med din nuvarande IP eller lämna tomt för att tillåta alla IP-adresser.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Kompakt logg');
 define('_AM_BUTTON_COMPACTLOG', 'Gör den kompakt!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Duplicerade (IP-adresser, typ) kommer att bli utesluten');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Senaste timmen');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [swedish] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Ingen av listorna sparades. Ange giltiga adresser eller prefix för grupp 1 som inkluderar din nuvarande IP, eller lämna fältet tomt för att tillåta alla IP-adresser.');

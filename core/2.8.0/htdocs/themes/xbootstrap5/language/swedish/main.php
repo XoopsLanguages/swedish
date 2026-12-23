@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Verktygsfält');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Visningsalternativ för kommentarer');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Blockredigering');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Redigera detta block');
+define('THEME_TOOLBAR_SETTINGS', 'Inställningar');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Kontrollpanel');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Systemkonfiguration');
+define('THEME_TOOLBAR_PREFERENCES', 'Inställningar');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Systemmodul');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Allmänna inställningar');
+define('THEME_TOOLBAR_MENUS', 'Menyer');
+define('THEME_TOOLBAR_LANGUAGES', 'Språk');
+define('THEME_TOOLBAR_TOOLS', 'Verktyg');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Systemalternativ');
+define('THEME_TOOLBAR_MODULES', 'Moduler');
+define('THEME_TOOLBAR_BLOCKS', 'Block');
+define('THEME_TOOLBAR_TEMPLATES', 'Mallar');
+define('THEME_TOOLBAR_MAINTENANCE', 'Underhåll');
+define('THEME_TOOLBAR_DEBUGMODE', 'Felsökningsläge');
+define('THEME_TOOLBAR_THIS_MODULE', 'Denna modul');
+define('THEME_TOOLBAR_USER_TOOLS', 'Användare');
+define('THEME_TOOLBAR_USERS', 'Användare');
+define('THEME_TOOLBAR_GROUPS', 'Grupper');
+define('THEME_TOOLBAR_RANKS', 'Rangordningar');
+define('THEME_TOOLBAR_FIND', 'Sök');
+define('THEME_TOOLBAR_MAIL', 'E-post');
+define('THEME_TOOLBAR_COMMENTS', 'Kommentarer');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Bild');
+define('THEME_TOOLBAR_IMAGES', 'Bilder');
+define('THEME_TOOLBAR_AVATARS', 'Avatarer');
+define('THEME_TOOLBAR_SMILIES', 'Smilisar');
+define('THEME_TOOLBAR_BANNERS', 'Banners');
