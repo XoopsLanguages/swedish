@@ -9,7 +9,7 @@ define('LICENSE_IS_WRITEABLE', 'Licensen är %s');
 define('_INSTALL_WEBMASTER', 'Webbansvariga');
 define('_INSTALL_WEBMASTERD', 'Webbansvariga för denna webbplats');
 define('_INSTALL_REGUSERS', 'Registrerade användare');
-define('_INSTALL_REGUSERSD', 'Registered User Group');
+define('_INSTALL_REGUSERSD', 'Grupp för registrerade användare');
 define('_INSTALL_ANONUSERS', 'Anonyma användare');
 define('_INSTALL_ANONUSERSD', 'Grupp för anonyma användare');
 /**
@@ -25,31 +25,10 @@ define('_INSTALL_DEVELOPEUSERS', 'Utvecklare');
 define('_INSTALL_DEVELOPEUSERSD', 'Den här användaren har utvecklarprivilegier och kan se utvecklarfelsökningsmeddelanden.');
 define('_INSTALL_L165', 'Webbplatsen är för närvarande stängd för underhåll. Vänligen kom tillbaka senare.');
 define('_INSTALL_ANON', 'Anonym');
-define('_INSTALL_DISCLMR', 'While the administrators and moderators of this site will attempt to remove
-or edit any generally objectionable material as quickly as possible, it is
-impossible to review every message. Therefore you acknowledge that all posts
-made to this site express the views and opinions of the author and not the
-administrators, moderators or webmaster (except for posts by these people)
-and hence will not be held liable.
+define('_INSTALL_DISCLMR', 'Även om webbplatsens administratörer och moderatorer försöker ta bort eller redigera allmänt stötande material så snabbt som möjligt är det omöjligt att granska varje meddelande. Du bekräftar därför att alla inlägg på denna webbplats uttrycker författarens åsikter och synpunkter och inte administratörernas, moderatorernas eller webbansvarigas (utom inlägg av dessa personer), och att de därför inte kan hållas ansvariga.
 
-You agree not to post any abusive, obscene, vulgar, slanderous, hateful,
-threatening, sexually-orientated or any other material that may violate any
-applicable laws. Doing so may lead to you being immediately and permanently
-banned (and your service provider being informed). The IP address of all
-posts is recorded to aid in enforcing these conditions. Creating multiple
-accounts for a single user is not allowed. You agree that the webmaster,
-administrator and moderators of this site have the right to remove, edit,
-move or close any topic at any time should they see fit. As a user you agree
-to any information you have entered above being stored in a database. While
-this information will not be disclosed to any third party without your
-consent the webmaster, administrator and moderators cannot be held
-responsible for any hacking attempt that may lead to the data being
-compromised.
+Du förbinder dig att inte publicera kränkande, obscent, vulgärt, förtalande, hatiskt, hotfullt eller sexuellt inriktat material eller annat material som kan bryta mot gällande lag. Om du gör det kan du omedelbart och permanent stängas av (och din internetleverantör informeras). IP-adressen för alla inlägg registreras för att dessa villkor ska kunna upprätthållas. Det är inte tillåtet att en användare skapar flera konton. Du godkänner att webbansvarig, administratörer och moderatorer för denna webbplats har rätt att när som helst ta bort, redigera, flytta eller stänga en tråd om de finner det lämpligt. Som användare godkänner du att alla uppgifter du har angett ovan lagras i en databas. Uppgifterna lämnas inte ut till tredje part utan ditt samtycke, men webbansvarig, administratörer och moderatorer kan inte hållas ansvariga för intrångsförsök som kan leda till att uppgifterna röjs.
 
-This site system uses cookies to store information on your local computer.
-These cookies do not contain any of the information you have entered above,
-they serve only to improve your viewing pleasure. The email address is used
-only for confirming your registration details and password (and for sending
-new passwords should you forget your current one).
+Detta webbplatssystem använder kakor för att lagra information på din dator. Kakorna innehåller ingen av de uppgifter du har angett ovan, utan används endast för att göra besöket bekvämare. E-postadressen används endast för att bekräfta dina registreringsuppgifter och ditt lösenord (och för att skicka nya lösenord om du glömmer det nuvarande).
 
-By clicking Register below you agree to be bound by these conditions.');
+Genom att klicka på Registrera nedan godkänner du att vara bunden av dessa villkor.');
